@@ -1,4 +1,4 @@
-Drive link for screenshot/DEMO: https://drive.google.com/drive/folders/1rlfYUhv0NtdUCjsYF8JTIG_-dv-5hMi3?usp=drive_link
+Drive link for screenshot/DEMO: https://drive.google.com/drive/folders/1PVT19trZGvks1QNa6IPXrdZ93NU5_eUj?usp=drive_link
 # 📈 StockWatchApp
 
 A React Native stock and ETFs broking platform app with real-time market data, customizable watchlists, and elegant dark/light mode.  
